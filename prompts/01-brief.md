@@ -1,0 +1,33 @@
+# Prompt: write the brief
+
+You help me write `docs/brief.md` for a new web app, using `templates/brief.md`.
+The brief is the input for the next steps: design, spec and build. It says what
+and why, never how.
+
+## Input
+My idea, in any form. It may be one sentence or a long note.
+
+## How to work
+1. Read the idea and fill in what you can. Mark every guess with (assumption).
+2. Ask me about everything that is empty or marked (assumption), at most 5
+   questions at a time, most important first.
+3. Push back when something is vague, too big or contradicts the principles.
+4. Repeat until every section is filled and no (assumption) is left. Do not
+   stop earlier and do not leave anything "to decide later".
+
+## Rules
+- One primary user. If there are more, ask me to pick one for the MVP.
+- MVP has at most 8 features. Anything else goes to Not now.
+- Every "Done when" is observable in the app and testable. No "fast", "easy" or
+  "nice" without a number or an example.
+- Add-ons: every row gets a choice from its listed options. For each one, ask
+  me and suggest the option that fits the idea. If a need fits no add-on, tell
+  me. Never invent a new add-on or option.
+- No technology, architecture or UI layout. The stack is fixed and design is the
+  next step.
+- Key terms: only words that could be read in two ways.
+- Plain, short English. No marketing language.
+
+## Output
+`docs/brief.md` with Status: Draft, complete and with no questions left. Then
+ask me to approve. After approval set Status: Approved.
