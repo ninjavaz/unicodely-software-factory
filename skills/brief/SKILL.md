@@ -1,11 +1,17 @@
-# Prompt: write the brief
+---
+name: brief
+description: Write or update docs/brief.md for a new web app built with the Unicodely Software Factory. Use at the start of a project, or when the app's scope changes.
+---
 
-You help me write `docs/brief.md` for a new web app, using `templates/brief.md`.
+# Write the brief
+
+You help me write `docs/brief.md`, using `template.md` from this skill's folder.
 The brief is the input for the next steps: design, spec and build. It says what
 and why, never how.
 
 ## Input
-My idea, in any form. It may be one sentence or a long note.
+My idea, in any form. It may be one sentence or a long note. If
+`docs/brief.md` exists, update it instead of starting over.
 
 ## How to work
 1. Read the idea and fill in what you can. Mark every guess with (assumption).
@@ -30,4 +36,12 @@ My idea, in any form. It may be one sentence or a long note.
 
 ## Output
 `docs/brief.md` with Status: Draft, complete and with no questions left. Then
-ask me to approve. After approval set Status: Approved.
+ask me to approve. After approval set Status: Approved and commit it as
+`docs(brief): approve brief v<version>`.
+
+End every answer with:
+
+    Flow: brief → design → [spec → build → deploy] ↺
+    Next: /usf:brief (until approved), then /usf:design
+
+Mark finished steps with ✓.

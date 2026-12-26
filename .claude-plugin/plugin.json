@@ -1,0 +1,10 @@
+{
+  "name": "usf",
+  "version": "0.1.0-beta",
+  "description": "Unicodely Software Factory: one command per flow step (beta)",
+  "homepage": "https://github.com/ninjavaz/unicodely-software-factory",
+  "author": {
+    "name": "Unicodely",
+    "url": "https://unicodely.net"
+  }
+}

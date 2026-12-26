@@ -1,0 +1,27 @@
+# Checks that every commit of a pull request follows Conventional Commits (same rule as .githooks/commit-msg).
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  commits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check commit messages
+        run: |
+          status=0
+          for sha in $(git rev-list --no-merges "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"); do
+            git log -1 --format=%B "$sha" > /tmp/msg
+            if ! sh .githooks/commit-msg /tmp/msg 2>/dev/null; then
+              echo "::error::$(git log -1 --format='%h %s' "$sha") does not follow Conventional Commits"
+              status=1
+            fi
+          done
+          exit $status

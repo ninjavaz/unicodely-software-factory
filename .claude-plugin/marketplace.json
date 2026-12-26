@@ -1,0 +1,12 @@
+{
+  "name": "unicodely",
+  "description": "Unicodely Software Factory: skills for building web apps with AI agents",
+  "owner": { "name": "Unicodely" },
+  "plugins": [
+    {
+      "name": "usf",
+      "source": "./",
+      "description": "Unicodely Software Factory: brief, design, spec, build and deploy commands (beta)"
+    }
+  ]
+}

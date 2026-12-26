@@ -1,10 +1,12 @@
 # Unicodely Software Factory Manifest v0.1
 
-2026-12-14 · v0.1 draft
+2026-12-26 · v0.1.0-beta
+
+> Beta. Expect breaking changes until v1.0.
 
 ## 0. What is it?
 
-A repeatable flow for the whole SDLC of web apps with AI agents, from the first brief through development to deployment. In v0.1 it is a set of docs, templates and prompts.
+A repeatable flow for the whole SDLC of web apps with AI agents, from the first brief through development to deployment. In v0.1 it is a Claude Code plugin with one command per flow step.
 
 ## 1. Goal
 
@@ -16,7 +18,7 @@ The scope is web applications only, greenfield, from an idea to a deployed produ
 
 ## 2. Flow
 
-Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix is one iteration, from spec to production. When the scope changes, go back and update the brief or the design first. Each step has its own prompt in `prompts/`, and tasks are tracked in GitHub Projects.
+Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix is one iteration, from spec to production. When the scope changes, go back and update the brief or the design first. Each step has its own command (see [Commands](#commands)), and tasks are tracked in GitHub Projects.
 
 | # | Step | Input | Output | Gate |
 |---|------|-------|--------|------|
@@ -25,6 +27,34 @@ Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix 
 | 3 | **Spec** | Brief, design, current code | One OpenSpec change (proposal, requirements with scenarios, technical design, tasks). Tasks go to GitHub Projects as issues | Human approves |
 | 4 | **Build** | Spec and issues | Code and tests, one PR per issue. The agent updates the issue status in GitHub Projects | CI is green, PR reviewed |
 | 5 | **Deploy** | Merged code on `develop` or `main` | Automatic deploy to dev or prod, see [Deployment](#deployment-initial-version) | Health check passes |
+
+A change to something that already works is a new iteration that starts with Spec. A bug, where the code does not do what the spec says, skips Spec: it is an issue labelled `bug` that goes straight to Build. The test is simple: if the behavior changes, write a spec.
+
+### Commands
+
+| Command | Step | When |
+|---------|------|------|
+| `/usf:brief` | 1. Brief | Once at the start, again when the scope changes |
+| `/usf:design` | 2. Design | Once at the start, again when the look changes |
+| `/usf:spec` | 3. Spec | Start of every iteration |
+| `/usf:build` | 4. Build | After the spec is approved, or for a bug |
+| `/usf:deploy` | 5. Deploy | After merge; checks the deploy and closes the iteration |
+
+Every command ends with a reminder of the whole flow and the next command:
+
+```
+Flow: brief ✓ → design → [spec → build → deploy] ↺
+Next: /usf:design
+```
+
+In v0.1.0-beta only `/usf:brief` exists.
+
+Install:
+
+```
+claude plugin marketplace add ninjavaz/unicodely-software-factory
+claude plugin install usf@unicodely
+```
 
 ### Stack versions
 
@@ -55,24 +85,29 @@ Dev and prod run on one server, both deployed automatically. A merge is the only
 
 ## 3. Architecture
 
-- The factory lives in a repo as documents, templates and prompts. It becomes a skill only after the flow has been proven on 1–2 apps.
-- **Stack presets:** the base repo depends on the chosen preset. Start with **one** preset and add more only when a real app needs them.
+- The factory is a Claude Code plugin. Each flow step is a skill in `skills/`, with its prompt and template.
+- Each stack preset is its own starter repo, starting with `unicodely-starter-angular-spring`. The database is always PostgreSQL from the starter.
+- OpenSpec does the heavy lifting in Spec and Build. The factory adds what OpenSpec does not have: brief, add-ons, stack, GitHub Projects and deploy.
 
-Planned repo structure:
+Repo structure:
 
 ```
-MANIFEST.md     ← this document
-templates/      ← brief.md, design.md
-prompts/        ← one prompt per flow step
-presets/        ← starting stacks (one for now)
+.claude-plugin/   ← marketplace and plugin
+.githooks/        ← commit-msg (Conventional Commits)
+skills/           ← one folder per flow step: SKILL.md + template
+MANIFEST.md       ← this document
+README.md
 ```
 
 ## 4. Factory Rules
 
-To do, in progress.
+1. **Conventional Commits.** Every repo (factory, starter, app) has `.githooks/commit-msg`, enabled once per clone with `git config core.hooksPath .githooks`, and CI checks every commit of a pull request.
+2. **One command per step.** Every command ends with a reminder of the whole flow and names the next command.
+3. **Markdown only.** No scripts, databases or extra control files. The app's state is what the repo already shows: brief, design, OpenSpec changes, issues and PRs.
 
 ## 5. Open questions
 
 - How to standardize hosting?
 - Design output: test which works better, Figma or HTML.
 - How much CPU and RAM does the server need for dev and prod? To be measured.
+- Do we need our own dashboard for the factory's work, or are GitHub Projects views enough?
