@@ -10,6 +10,10 @@
 
 </div>
 
+```
+claude plugin marketplace add ninjavaz/unicodely-software-factory && claude plugin install usf@unicodely
+```
+
 > Beta. Expect breaking changes until v1.0.
 
 ## How it works

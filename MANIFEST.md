@@ -87,6 +87,7 @@ Dev and prod run on one server, both deployed automatically. A merge is the only
 
 - The factory is a Claude Code plugin. Each flow step is a skill in `skills/`, with its prompt and template.
 - Each stack preset is its own starter repo, starting with `unicodely-starter-angular-spring`. The database is always PostgreSQL from the starter.
+- Every starter has an always-on `CLAUDE.md` with the rules: the stack, Conventional Commits, the flow, and no work outside the spec. It keeps agents on track even when someone skips a command.
 - OpenSpec does the heavy lifting in Spec and Build. The factory adds what OpenSpec does not have: brief, add-ons, stack, GitHub Projects and deploy.
 
 Repo structure:
