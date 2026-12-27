@@ -52,7 +52,7 @@ In v0.1.0-beta only `/usf:brief` exists.
 Install:
 
 ```
-claude plugin marketplace add ninjavaz/unicodely-software-factory
+claude plugin marketplace add unicodely/unicodely-software-factory
 claude plugin install usf@unicodely
 ```
 

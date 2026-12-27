@@ -11,7 +11,7 @@
 </div>
 
 ```
-claude plugin marketplace add ninjavaz/unicodely-software-factory && claude plugin install usf@unicodely
+claude plugin marketplace add unicodely/unicodely-software-factory && claude plugin install usf@unicodely
 ```
 
 > Beta. Expect breaking changes until v1.0.
@@ -49,7 +49,7 @@ Next: /usf:design
 In Claude Code:
 
 ```
-claude plugin marketplace add ninjavaz/unicodely-software-factory
+claude plugin marketplace add unicodely/unicodely-software-factory
 claude plugin install usf@unicodely
 ```
 
