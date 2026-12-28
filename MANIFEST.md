@@ -25,10 +25,12 @@ Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix 
 | 1 | **Brief** | Idea | `docs/brief.md` with problem, target users, features with acceptance criteria, out of scope | Human approves |
 | 2 | **Design** | 2–5 references (screenshots, links) and a few words on the mood | `docs/design.md`, a short style guide (colors, typography, components) | Human approves |
 | 3 | **Spec** | Brief, design, current code | One OpenSpec change (proposal, requirements with scenarios, technical design, tasks). Tasks go to GitHub Projects as issues | Human approves |
-| 4 | **Build** | Spec and issues | Code and tests, one PR per issue. The agent updates the issue status in GitHub Projects | CI is green, PR reviewed |
+| 4 | **Build** | Spec and issues | Code and tests, one PR per stage that closes its issues. The agent updates the issue status in GitHub Projects | CI is green, PR reviewed |
 | 5 | **Deploy** | Merged code on `develop` or `main` | Automatic deploy to dev or prod, see [Deployment](#deployment-initial-version) | Health check passes |
 
 A change to something that already works is a new iteration that starts with Spec. A bug, where the code does not do what the spec says, skips Spec: it is an issue labelled `bug` that goes straight to Build. The test is simple: if the behavior changes, write a spec.
+
+The first `/usf:spec` is a kickstart: it turns the whole approved brief and design into one OpenSpec change, `01-kickstart`, with its tasks grouped into stages. One `/usf:build` builds all of it, stage by stage, with tests after each stage. After that, every new feature or change is its own spec → build → deploy. The command knows it is the first run when `openspec/` has no specs and no changes yet. If the brief or the design is missing or not approved, it stops and names the command to run. Brief and design stay the reference for every change: update them only when the product or its look changes.
 
 ### Commands
 
