@@ -24,13 +24,13 @@ Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix 
 |---|------|-------|--------|------|
 | 1 | **Brief** | Idea | `docs/brief.md` with problem, target users, features with acceptance criteria, out of scope | Human approves |
 | 2 | **Design** | 2–5 references (screenshots, links) and a few words on the mood | `docs/design.md`, a short style guide (colors, typography, components) | Human approves |
-| 3 | **Spec** | Brief, design, current code | One OpenSpec change (proposal, requirements with scenarios, technical design, tasks). Tasks go to GitHub Projects as issues | Human approves |
+| 3 | **Spec** | Brief, design, current code | One spec file, `docs/specs/<nn>-<name>.md`: what we build, what not, when it is done, and the stages. After approval its tasks go to GitHub Issues, labelled by stage, on the GitHub Projects board | Human approves |
 | 4 | **Build** | Spec and issues | Code and tests, one PR per stage that closes its issues. The agent updates the issue status in GitHub Projects | CI is green, PR reviewed |
 | 5 | **Deploy** | Merged code on `develop` or `main` | Automatic deploy to dev or prod, see [Deployment](#deployment-initial-version) | Health check passes |
 
 A change to something that already works is a new iteration that starts with Spec. A bug, where the code does not do what the spec says, skips Spec: it is an issue labelled `bug` that goes straight to Build. The test is simple: if the behavior changes, write a spec.
 
-The first `/usf:spec` is a kickstart: it turns the whole approved brief and design into one OpenSpec change, `01-kickstart`, with its tasks grouped into stages. One `/usf:build` builds all of it, stage by stage, with tests after each stage. After that, every new feature or change is its own spec → build → deploy. The command knows it is the first run when `openspec/` has no specs and no changes yet. If the brief or the design is missing or not approved, it stops and names the command to run. Brief and design stay the reference for every change: update them only when the product or its look changes.
+The first `/usf:spec` is a kickstart: it turns the whole approved brief and design into one spec, `docs/specs/01-kickstart.md`, with the work split into stages. One `/usf:build` builds all of it, stage by stage, with tests after each stage. After that, every new feature or change is its own spec → build → deploy. The command knows it is the first run when `docs/specs/` is empty. If the brief or the design is missing or not approved, it stops and names the command to run. Brief and design stay the reference for every change: update them only when the product or its look changes.
 
 ### Commands
 
@@ -90,7 +90,7 @@ Dev and prod run on one server, both deployed automatically. A merge is the only
 - The factory is a Claude Code plugin. Each flow step is a skill in `skills/`, with its prompt and template.
 - Each stack preset is its own starter repo, starting with `unicodely-starter-angular-spring`. The database is always PostgreSQL from the starter.
 - Every starter has an always-on `CLAUDE.md` with the rules: the stack, Conventional Commits, the flow, and no work outside the spec. It keeps agents on track even when someone skips a command.
-- OpenSpec does the heavy lifting in Spec and Build. The factory adds what OpenSpec does not have: brief, add-ons, stack, GitHub Projects and deploy.
+- No spec framework. A spec is one markdown file per change in `docs/specs/`, and tasks live only in GitHub Issues, so nothing is tracked twice.
 
 Repo structure:
 
@@ -106,7 +106,7 @@ README.md
 
 1. **Conventional Commits.** Every repo (factory, starter, app) has `.githooks/commit-msg`, enabled once per clone with `git config core.hooksPath .githooks`, and CI checks every commit of a pull request.
 2. **One command per step.** Every command ends with a reminder of the whole flow and names the next command.
-3. **Markdown only.** No scripts, databases or extra control files. The app's state is what the repo already shows: brief, design, OpenSpec changes, issues and PRs.
+3. **Markdown only.** No scripts, databases or extra control files. The app's state is what the repo already shows: brief, design, specs, issues and PRs.
 
 ## 5. Open questions
 

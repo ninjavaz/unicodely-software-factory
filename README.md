@@ -33,7 +33,7 @@ Brief and design happen once. Then every feature or fix is one loop: spec, build
 |---------|------|--------|
 | `/usf:brief` | Writes `docs/brief.md` with you, asking until nothing is missing | ✅ ready |
 | `/usf:design` | Turns your references into a short style guide | 🔜 soon |
-| `/usf:spec` | Writes an OpenSpec change and creates GitHub issues | 🔜 soon |
+| `/usf:spec` | Writes a spec and creates GitHub issues | 🔜 soon |
 | `/usf:build` | Builds one issue per PR | 🔜 soon |
 | `/usf:deploy` | Checks the automatic deploy and closes the loop | 🔜 soon |
 
