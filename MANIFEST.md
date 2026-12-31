@@ -23,7 +23,7 @@ Steps 1–2 run once at the start. Steps 3–5 are a loop: every feature or fix 
 | # | Step | Input | Output | Gate |
 |---|------|-------|--------|------|
 | 1 | **Brief** | Idea | `docs/brief.md` with problem, target users, features with acceptance criteria, out of scope | Human approves |
-| 2 | **Design** | 2–5 references (screenshots, links) and a few words on the mood | `docs/design.md`, a short style guide (colors, typography, components) | Human approves |
+| 2 | **Design** | Brief, a few words on the mood, optional screenshots or links | `DESIGN.md` (Google's format), tokens in `styles.css` and a style guide page at `/ui`, chosen from 3 directions | Human approves |
 | 3 | **Spec** | Brief, design, current code | One spec file, `docs/specs/<nn>-<name>.md`: what we build, what not, when it is done, and the stages. After approval its tasks go to GitHub Issues, labelled by stage, on the GitHub Projects board | Human approves |
 | 4 | **Build** | Spec and issues | Code and tests, one PR per stage that closes its issues. The agent updates the issue status in GitHub Projects | CI is green, PR reviewed |
 | 5 | **Deploy** | Merged code on `develop` or `main` | Automatic deploy to dev or prod, see [Deployment](#deployment-initial-version) | Health check passes |
@@ -49,7 +49,7 @@ Flow: brief ✓ → design → [spec → build → deploy] ↺
 Next: /usf:design
 ```
 
-In v0.1.0-beta only `/usf:brief` exists.
+In v0.1.0-beta only `/usf:brief` and `/usf:design` exist.
 
 Install:
 
