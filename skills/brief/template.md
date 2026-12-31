@@ -22,6 +22,12 @@
 ## Not now
 Comma-separated list of things that are out of the MVP.
 
+## Constraints
+Technical decisions made on purpose: integrations, data formats, where data is kept,
+budget limits. One line each, with the reason. "None" if there are none.
+
+- 
+
 ## Add-ons
 Only these add-ons exist. Pick from the listed options, nothing else.
 The database is always PostgreSQL from the starter repo and is not an add-on.

@@ -1,6 +1,6 @@
 {
   "name": "usf",
-  "version": "0.1.3-beta",
+  "version": "0.1.4-beta",
   "description": "Unicodely Software Factory: one command per flow step (beta)",
   "homepage": "https://github.com/unicodely/unicodely-software-factory",
   "author": {

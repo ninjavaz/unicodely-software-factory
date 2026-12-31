@@ -33,8 +33,13 @@ My idea, in any form. It may be one sentence or a long note. If
 - Add-ons: every row gets a choice from its listed options. For each one, ask
   me and suggest the option that fits the idea. If a need fits no add-on, tell
   me. Never invent a new add-on or option.
-- No technology, architecture or UI layout. The stack is fixed and design is the
-  next step.
+- Never delete or drop anything I gave you. If it does not fit a section, put it
+  in Constraints or ask me where it belongs.
+- Technical decisions I make on purpose (integrations, data formats, where data
+  is kept, budget limits) go to Constraints. Do not add the stack or any
+  technology yourself: it is fixed in the starter. If something I ask for
+  conflicts with the fixed stack, tell me and ask; never remove it silently.
+- No UI layout: design is the next step.
 - Key terms: only words that could be read in two ways.
 - Talk to me in the language I write in (English when unsure). Files you write
   are always in English, like everything else in the repo.

@@ -4,7 +4,7 @@
 
 **Build web apps like cars in a factory: one standard flow, from idea to production, run by AI agents.**
 
-![version](https://img.shields.io/badge/version-0.1.3--beta-orange)
+![version](https://img.shields.io/badge/version-0.1.4--beta-orange)
 ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-blueviolet)
 ![Conventional Commits](https://img.shields.io/badge/commits-conventional-blue)
 
