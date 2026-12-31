@@ -1,6 +1,8 @@
 ---
 name: brief
-description: Write or update docs/brief.md for a new web app built with the Unicodely Software Factory. Use at the start of a project, or when the app's scope changes.
+description: "Step 1 of 5: turn your idea into a complete, approved brief (docs/brief.md)."
+when_to_use: At the start of a new app built with the Unicodely Software Factory, or when the app's scope changes.
+argument-hint: "[your idea, in any form]"
 ---
 
 # Write the brief

@@ -1,6 +1,8 @@
 ---
 name: design
-description: Create or update the look of a web app built with the Unicodely Software Factory - three style directions to pick from, then DESIGN.md, design tokens and a living style guide at /ui. Use after the brief is approved, or when the look changes.
+description: "Step 2 of 5: pick the look from 3 directions, then get DESIGN.md and a style guide page at /ui."
+when_to_use: After the brief is approved, or when the look of the app changes.
+argument-hint: "[mood words, links or screenshots]"
 ---
 
 # Design the look

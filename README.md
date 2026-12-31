@@ -4,7 +4,7 @@
 
 **Build web apps like cars in a factory: one standard flow, from idea to production, run by AI agents.**
 
-![version](https://img.shields.io/badge/version-0.1.2--beta-orange)
+![version](https://img.shields.io/badge/version-0.1.3--beta-orange)
 ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-blueviolet)
 ![Conventional Commits](https://img.shields.io/badge/commits-conventional-blue)
 
@@ -36,6 +36,7 @@ Brief and design happen once. Then every feature or fix is one loop: spec, build
 | `/usf:spec` | Writes a spec and creates GitHub issues | 🔜 soon |
 | `/usf:build` | Builds one issue per PR | 🔜 soon |
 | `/usf:deploy` | Checks the automatic deploy and closes the loop | 🔜 soon |
+| `/usf:help` | Explains the flow and tells you what to run next | ✅ beta |
 
 Every command ends with where you are and what comes next:
 
