@@ -68,6 +68,8 @@ and the page at phone width.
 - Ask one question at a time, the most important first. Use the AskUserQuestion
   tool with 2-4 short options and put your recommended answer first; I can pick
   one or type my own. Wait for my answer before the next question.
+- Talk to me in the language I write in (English when unsure). Files you write
+  are always in English, like everything else in the repo.
 - Explain any design word you use in a few words.
 - Take the idea of a reference (layout, mood), never copy its brand 1:1.
 - Components are Spartan UI only (the Angular port of shadcn/ui) with Tailwind. A missing one is added with

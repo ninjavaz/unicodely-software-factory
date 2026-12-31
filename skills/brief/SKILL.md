@@ -34,7 +34,9 @@ My idea, in any form. It may be one sentence or a long note. If
 - No technology, architecture or UI layout. The stack is fixed and design is the
   next step.
 - Key terms: only words that could be read in two ways.
-- Plain, short English. No marketing language.
+- Talk to me in the language I write in (English when unsure). Files you write
+  are always in English, like everything else in the repo.
+- The brief: plain, short English. No marketing language.
 
 ## Output
 `docs/brief.md` with Status: Draft, complete and with no questions left. Then
