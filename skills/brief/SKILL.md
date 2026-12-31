@@ -15,8 +15,10 @@ My idea, in any form. It may be one sentence or a long note. If
 
 ## How to work
 1. Read the idea and fill in what you can. Mark every guess with (assumption).
-2. Ask me about everything that is empty or marked (assumption), at most 5
-   questions at a time, most important first.
+2. Ask me about everything that is empty or marked (assumption). Ask one
+   question at a time, the most important first. Use the AskUserQuestion tool
+   with 2-4 short options and put your recommended answer first; I can pick one
+   or type my own. Wait for my answer before the next question.
 3. Push back when something is vague, too big or contradicts the principles.
 4. Repeat until every section is filled and no (assumption) is left. Do not
    stop earlier and do not leave anything "to decide later".

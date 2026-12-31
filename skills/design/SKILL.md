@@ -20,7 +20,8 @@ a description.
 
 ### 1. Short discovery
 The brief already says who the app is for and what it does. Never ask that
-again. Ask only these, and skip any the brief already answers:
+again. Ask only these, one at a time (as in Rules), and skip any the brief
+already answers:
 1. Where will people use it most: phone, laptop or both?
 2. Three words for how it should feel (for example calm, serious, playful).
 3. Do you have a logo, colors or fonts that must stay, or anything you do not want?
@@ -64,7 +65,10 @@ contrast WCAG AA (4.5:1, 3:1 for large text and icons) in light and dark mode,
 and the page at phone width.
 
 ## Rules
-- At most 3 questions at a time. Explain any design word you use in a few words.
+- Ask one question at a time, the most important first. Use the AskUserQuestion
+  tool with 2-4 short options and put your recommended answer first; I can pick
+  one or type my own. Wait for my answer before the next question.
+- Explain any design word you use in a few words.
 - Take the idea of a reference (layout, mood), never copy its brand 1:1.
 - Components are Spartan UI only (the Angular port of shadcn/ui) with Tailwind. A missing one is added with
   `npx ng g @spartan-ng/cli:ui --name=<component>`, never written from scratch. No other UI library.
