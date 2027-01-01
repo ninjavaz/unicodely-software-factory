@@ -40,6 +40,10 @@ My idea, in any form. It may be one sentence or a long note. If
   technology yourself: it is fixed in the starter. If something I ask for
   conflicts with the fixed stack, tell me and ask; never remove it silently.
 - No UI layout: design is the next step.
+- For each feature, cover the empty, finished and failed state if the user can
+  reach it.
+- Before asking for approval, check that the MVP delivers the Promise. If
+  something the Promise needs is in Not now, tell me and ask.
 - Key terms: only words that could be read in two ways.
 - Talk to me in the language I write in (English when unsure). Files you write
   are always in English, like everything else in the repo.
