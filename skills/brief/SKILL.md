@@ -17,10 +17,11 @@ My idea, in any form. It may be one sentence or a long note. If
 
 ## How to work
 1. Read the idea and fill in what you can. Mark every guess with (assumption).
-2. Ask me about everything that is empty or marked (assumption). Ask one
-   question at a time, the most important first. Use the AskUserQuestion tool
-   with 2-4 short options and put your recommended answer first; I can pick one
-   or type my own. Wait for my answer before the next question.
+2. Ask me about everything that is empty or marked (assumption), the most
+   important first. Use the AskUserQuestion tool and put up to 4 questions in
+   one call, each with 2-4 short options and your recommended answer first; I
+   can pick one or type my own. Ask a question alone only when its answer
+   changes the next ones. Ask about all add-ons in one call.
 3. Push back when something is vague, too big or contradicts the principles.
 4. Repeat until every section is filled and no (assumption) is left. Do not
    stop earlier and do not leave anything "to decide later".
@@ -29,10 +30,10 @@ My idea, in any form. It may be one sentence or a long note. If
      example values.
    - Try to break every definition, rule and choice: another kind of user, an
      in-between case, wrong input, a change of mind later. Ask me about each
-     case the brief does not answer, most important first. Only cases a real
-     user is likely to meet.
+     case the brief does not answer, up to 4 in one call, most important
+     first. Only cases a real user is likely to meet.
    - When I change something, check what else in the brief it affects and fix
-     it too. Then show me the new walkthrough.
+     it too. Then show me only the steps that changed.
    Stop when I confirm the walkthrough.
 
 ## Rules
@@ -40,8 +41,8 @@ My idea, in any form. It may be one sentence or a long note. If
 - MVP has at most 8 features. Anything else goes to Not now.
 - Every "Done when" is observable in the app and testable. No "fast", "easy" or
   "nice" without a number or an example.
-- Add-ons: every row gets a choice from its listed options. For each one, ask
-  me and suggest the option that fits the idea. If a need fits no add-on, tell
+- Add-ons: every row gets a choice from its listed options. Suggest the option
+  that fits the idea. If a need fits no add-on, tell
   me. Never invent a new add-on or option.
 - Never delete or drop anything I gave you. If it does not fit a section, put it
   in Constraints or ask me where it belongs.
@@ -55,6 +56,8 @@ My idea, in any form. It may be one sentence or a long note. If
 - Before asking for approval, check that the MVP delivers the Promise. If
   something the Promise needs is in Not now, tell me and ask.
 - Key terms: only words that could be read in two ways.
+- Write `docs/brief.md` once the questions are answered, then edit only what
+  changes. Do not read it again after your own edits.
 - Talk to me in the language I write in (English when unsure). Files you write
   are always in English, like everything else in the repo.
 - The brief: plain, short English. No marketing language.
