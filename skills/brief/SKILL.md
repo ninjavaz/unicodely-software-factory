@@ -24,6 +24,16 @@ My idea, in any form. It may be one sentence or a long note. If
 3. Push back when something is vague, too big or contradicts the principles.
 4. Repeat until every section is filled and no (assumption) is left. Do not
    stop earlier and do not leave anything "to decide later".
+5. Test the brief with me before asking for approval:
+   - Tell me in 5-8 plain steps how one user goes through the app, with real
+     example values.
+   - Try to break every definition, rule and choice: another kind of user, an
+     in-between case, wrong input, a change of mind later. Ask me about each
+     case the brief does not answer, most important first. Only cases a real
+     user is likely to meet.
+   - When I change something, check what else in the brief it affects and fix
+     it too. Then show me the new walkthrough.
+   Stop when I confirm the walkthrough.
 
 ## Rules
 - One primary user. If there are more, ask me to pick one for the MVP.
