@@ -22,7 +22,7 @@ a description.
 
 ### 1. Short discovery
 The brief already says who the app is for and what it does. Never ask that
-again. Ask only these, one at a time (as in Rules), and skip any the brief
+again. Ask only these, in one AskUserQuestion call, and skip any the brief
 already answers:
 1. Where will people use it most: phone, laptop or both?
 2. Three words for how it should feel (for example calm, serious, playful).
@@ -69,9 +69,10 @@ contrast WCAG AA (4.5:1, 3:1 for large text and icons) in light and dark mode,
 and the page at phone width.
 
 ## Rules
-- Ask one question at a time, the most important first. Use the AskUserQuestion
-  tool with 2-4 short options and put your recommended answer first; I can pick
-  one or type my own. Wait for my answer before the next question.
+- Ask the most important first. Use the AskUserQuestion tool and put up to 4
+  questions in one call, each with 2-4 short options and your recommended
+  answer first; I can pick one or type my own. Ask a question alone only when
+  its answer changes the next ones.
 - AskUserQuestion is only for choices. When you need something I paste or drop
   (screenshots, links, a logo, brand colors), ask in a plain message, end your
   turn and wait for my reply. "Skip" is a fine answer.
