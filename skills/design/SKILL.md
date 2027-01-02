@@ -26,12 +26,14 @@ again. Ask only these, one at a time (as in Rules), and skip any the brief
 already answers:
 1. Where will people use it most: phone, laptop or both?
 2. Three words for how it should feel (for example calm, serious, playful).
-3. Do you have a logo, colors or fonts that must stay, or anything you do not want?
+3. Is there anything you do not want (for example dark mode only, gradients)?
 
 "I don't know" is a fine answer: then you propose.
 
-### 2. Inspiration
-Ask me to drop my own screenshots or links. Also suggest these free sources,
+### 2. Inspiration and brand
+In one plain message (not AskUserQuestion), ask me to drop my own screenshots or
+links, and a logo, colors or fonts that must stay, if I have them. Also suggest
+these free sources,
 with 2-3 search terms that fit the app type from the brief:
 
 | Source | For |
@@ -43,7 +45,7 @@ with 2-3 search terms that fit the app type from the brief:
 | realtimecolors.com | Colors and fonts tried on a real page |
 | tweakcn.com | Ready shadcn/ui themes; Spartan uses the same token names |
 
-I pick 2-5 references or skip this step.
+Then end your turn and wait. I send 2-5 references, or write "skip".
 
 ### 3. Three directions
 Propose 3 clearly different directions. For each one: a name, the mood in one
@@ -70,6 +72,9 @@ and the page at phone width.
 - Ask one question at a time, the most important first. Use the AskUserQuestion
   tool with 2-4 short options and put your recommended answer first; I can pick
   one or type my own. Wait for my answer before the next question.
+- AskUserQuestion is only for choices. When you need something I paste or drop
+  (screenshots, links, a logo, brand colors), ask in a plain message, end your
+  turn and wait for my reply. "Skip" is a fine answer.
 - Talk to me in the language I write in (English when unsure). Files you write
   are always in English, like everything else in the repo.
 - Explain any design word you use in a few words.
